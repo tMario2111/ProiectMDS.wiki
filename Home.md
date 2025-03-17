@@ -1,1 +1,1 @@
-* [User Stories!](https://github.com/tMario2111/ProiectMDS/wiki/User-Stories)
+* [User Stories](https://github.com/tMario2111/ProiectMDS/wiki/User-Stories)
