@@ -9,4 +9,7 @@
 * As a player, I want to be able to surrender, ending the match earlier.
 * As a player, I want to be able to issue a rematch, which my opponent can accept.
 * As a user, I want to be able to spectate an ongoing match
-* As a user, I want to be able to see a historic of my last games
+* As a user, I want to be able to see a history of my last games
+* As a user, I want to comment on an ongoing match
+* As a user with an account, I want to be able to contact other users 
+* As a player, I want to have the option to send messages to my opponent
